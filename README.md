@@ -20,7 +20,7 @@ LLM은 스크립트 출력을 그대로 전달하므로 수치 왜곡(hallucinat
 이 저장소는 plugin이자 marketplace로 동작한다:
 
 ```
-/plugin marketplace add <github-user>/memreport-tools
+/plugin marketplace add xanadu92/memreport-tools
 /plugin install memreport-tools@memreport-tools
 ```
 
