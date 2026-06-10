@@ -1,0 +1,18 @@
+{
+  "name": "memreport-tools",
+  "description": "Unreal Engine .memreport analysis toolkit — single-snapshot deep analysis (memreport-analyze) and before/after diff for memory leak hunting (memreport-diff). Reports are produced in Korean Markdown.",
+  "version": "1.0.0",
+  "author": {
+    "name": "xanadu92",
+    "email": "xanadu92@alt9.co.kr"
+  },
+  "keywords": [
+    "unreal-engine",
+    "memreport",
+    "memory",
+    "memory-leak",
+    "profiling",
+    "gamedev"
+  ],
+  "license": "MIT"
+}

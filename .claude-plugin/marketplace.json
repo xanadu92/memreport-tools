@@ -1,0 +1,18 @@
+{
+  "name": "memreport-tools",
+  "owner": {
+    "name": "xanadu92",
+    "email": "xanadu92@alt9.co.kr"
+  },
+  "metadata": {
+    "description": "Unreal Engine memreport analysis plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "memreport-tools",
+      "source": "./",
+      "description": "Analyze a single UE .memreport or diff two snapshots to hunt memory leaks. Korean Markdown reports."
+    }
+  ]
+}
